@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radha Modi — Product Manager</title>
+<meta name="description" content="Radha Modi, Series 7 licensed product manager in clearing and brokerage. Product experience across the trade life cycle at Axos Securities, Robinhood and Cash App.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, assured, back-office expertise made visible
+   IDEA a trade travelling left to right along one line, time running underneath it
+   PICTURE a long horizontal timeline: ruler of time phases, axis with markers, notes above and below
+   COLOUR eggshell ground, black ink, taupe and brown neutrals, navy line, muted orange for the current stop
+   TYPE Fraunces display, Inter text. LAYOUT header, title, scrolling timeline, controls */
+:root{color-scheme:light;--bg:#f2eee5;--paper:#faf8f3;--ink:#17171a;--soft:#3e3b37;--mut:#756c61;--line:#d6cdbf;--taupe:#b8ab9a;--brown:#6b4f3a;--navy:#1f2b47;--org:#c46d35;--grn:#6f8159;--col:230px;--lab:160px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.015em}
+.w{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+@media(max-width:600px){:root{--col:200px;--lab:112px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font:600 clamp(24px,3vw,30px)/1.1 Fraunces,Georgia,serif;color:var(--ink);text-decoration:none}
+.role{margin:4px 0 0;font-size:15px;color:var(--brown)}
+.role .sep{margin:0 10px;color:var(--taupe)}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid #c9bfb0;color:var(--ink);transition:border-color .2s,background .2s}
+.btn:hover{border-color:var(--navy)}.btn:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+.btn.p{background:var(--navy);border-color:var(--navy);color:#fff}.btn.p:hover{background:#2c3b60}
+.intro{padding:clamp(36px,6vw,72px) 0 clamp(24px,4vw,40px)}
+.kick{font-size:14px;color:var(--brown);margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.kick::before{content:"";width:22px;height:2px;background:var(--org)}
+.intro h1{font-size:clamp(38px,6vw,68px);line-height:1.02;margin:0 0 14px;max-width:16ch;text-wrap:balance}
+.intro p{margin:0;color:var(--soft);font-size:17px;max-width:600px}
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-size:13.5px;color:var(--soft)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{display:inline-block;width:26px;height:14px;border-radius:4px}
+.legend .sw-led{background:var(--navy)}.legend .sw-fam{border:1.5px dashed var(--navy)}.legend .sw-sup{border:1.5px solid var(--navy);background:var(--paper)}
+</style>
+<div class="w">
+<header class="top">
+<div><a class="brand" href="#">Radha Modi</a><p class="role">Product Manager<span class="sep" aria-hidden="true">|</span>Series 7 licensed</p></div>
+<div class="cta"><a class="btn p" href="mailto:radhasmodi.0@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/radha-modi-b61822a4" target="_blank" rel="noopener">LinkedIn</a></div>
+</header>
+<section class="intro">
+<p class="kick">Experience across the trade life cycle</p>
+<h1>Product Experience</h1>
+<div class="legend"><span><i class="sw-led"></i>Product led</span><span><i class="sw-sup"></i>Supported</span><span><i class="sw-fam"></i>Working Knowledge</span></div>
+</section>
+</div>
+
+<style>
+.scroller{overflow-x:auto;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--taupe) transparent;cursor:grab;padding:0 max(5vw,18px) 18px}
+.scroller.drag{cursor:grabbing;scroll-behavior:auto;user-select:none}
+.scroller:focus-visible{outline:2px solid var(--navy);outline-offset:-2px}
+.tl{position:relative;display:grid;grid-template-columns:var(--lab) repeat(10,var(--col));grid-template-rows:auto auto 48px repeat(3,minmax(96px,auto));width:max-content}
+/* sticky lane labels and the blank cells above them */
+.lab{grid-column:1;position:sticky;left:0;z-index:3;background:var(--bg);display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding-right:12px;border-bottom:1px solid var(--line)}
+.lab i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--c)}
+.cover{grid-column:1;position:sticky;left:0;z-index:3;background:var(--bg)}
+.lane{grid-column:2/-1;border-bottom:1px solid var(--line)}
+.r1{grid-row:4}.r2{grid-row:5}.r3{grid-row:6}
+.lab.r1,.lane.r1{border-top:1px solid var(--line)}
+.cell{padding:10px 12px 10px 10px;align-self:center}
+.chip{display:block;border-radius:9px;padding:9px 12px;line-height:1.3}
+.chip small{display:block;font-size:11.5px;margin-bottom:2px}
+.chip b{display:block;font-size:14px;font-weight:600}
+.chip+.chip{margin-top:8px}
+.chip ul{margin:0;padding-left:16px;font-size:11.5px;font-weight:600;color:#56627a}
+.chip li+li{margin-top:2px}
+.chip.led{background:var(--c);color:#fff}.chip.led small{opacity:.82}
+.chip.sup{background:var(--paper);border:1.5px solid var(--c);color:var(--ink)}.chip.sup small{color:var(--d,var(--c))}
+.chip.fam{background:transparent;border:1.5px dashed var(--c);color:var(--ink)}.chip.fam b{font-size:11.5px;color:#56627a}.chip.fam small{color:var(--d,var(--c))}
+.ax{--c:var(--navy)}.rh{--c:var(--grn);--d:#4f5e3f}.ca{--c:var(--org);--d:#9a5022}
+/* time ruler */
+.ph{grid-row:1;border-left:1px solid var(--taupe);border-top:1px solid var(--line);padding:10px 0 10px 12px;font-size:13px;font-weight:600;color:var(--brown);position:relative}
+.ph small{display:block;font-weight:400;color:var(--mut);font-size:12px}
+.ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--line)}
+.ph.blank{border-left:0;border-top:0}.ph.blank::after{display:none}
+/* axis */
+.axis{grid-row:3;grid-column:2/-1;position:relative}
+.axis::before{content:"";position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1.5px;background:var(--line);border-radius:3px}
+.fill{position:absolute;left:0;top:50%;height:3px;margin-top:-1.5px;width:0;background:var(--navy);border-radius:3px;transition:width .3s}
+.axis::after{content:"";position:absolute;right:-2px;top:50%;margin-top:-7px;border:7px solid transparent;border-left:11px solid var(--line);border-right:0}
+.node{grid-row:3;align-self:center;justify-self:start;margin-left:14px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid var(--taupe);z-index:1;transition:all .3s}
+.node.seen{background:var(--navy);border-color:var(--navy)}
+.node.on{background:var(--org);border-color:var(--org);box-shadow:0 0 0 7px rgba(196,109,53,.16)}
+.node.main{width:28px;height:28px;margin-left:10px}
+/* stage notes */
+.st{grid-row:2;align-self:end;padding:24px 18px 14px 14px;position:relative}
+.st .n{font:500 14px Fraunces,Georgia,serif;color:var(--org);margin:0 0 2px}
+.st h2{font-size:clamp(19px,1.9vw,22px);line-height:1.15;margin:0}
+.st p{margin:0 0 8px;color:var(--soft);font-size:15px}
+.st .k{font-size:12.5px;color:var(--mut);margin:0}
+.st.main h2{color:var(--navy)}
+.cat{display:inline-flex;align-items:center;font-size:12px;font-weight:600;line-height:1.4;border-radius:999px;padding:3px 11px;margin:0 0 10px;border:1px solid var(--taupe);color:var(--brown);background:transparent}
+.cat.led{background:var(--navy);border-color:var(--navy);color:#fff}
+.cat.sup{border-color:var(--navy);color:var(--navy)}
+.cat.tbd{border-style:dashed;color:var(--mut)}
+.st.ms h2{display:inline-block;background:var(--paper);border:1.5px solid var(--navy);border-radius:10px;padding:8px 14px;margin:0}
+.st .tag{display:block;font-size:20px;line-height:1;color:var(--navy);margin-bottom:6px}
+</style>
+<section class="scroller" id="sc" tabindex="0" aria-label="Trade lifecycle timeline, scroll sideways">
+<div class="tl" id="tl">
+
+<div class="cover" style="grid-row:1/4"></div>
+<div class="ph blank" style="grid-column:2/4">&nbsp;</div>
+<div class="ph" style="grid-column:4/6">Trade Date</div>
+<div class="ph" style="grid-column:6">T to T+1<small>Post-trade</small></div>
+<div class="ph" style="grid-column:7">T+1<small>Settlement</small></div>
+<div class="ph" style="grid-column:8/12">After Settlement</div>
+
+<div class="st" style="grid-column:2"><p class="n">01</p><h2>Account opening</h2></div>
+<div class="st" style="grid-column:3"><p class="n">02</p><h2>Account funding</h2></div>
+<div class="st" style="grid-column:4"><p class="n">03</p><h2>Order entry</h2></div>
+<div class="st main ms" style="grid-column:5"><span class="tag" role="img" aria-label="Key milestone" title="Key milestone">&#9733;</span><p class="n">04</p><h2>Trade execution</h2></div>
+<div class="st" style="grid-column:6"><p class="n">05</p><h2>Trade Corrections, Cancels, Rebills</h2></div>
+<div class="st" style="grid-column:7"><p class="n">06</p><h2>Trade settlement</h2></div>
+<div class="st" style="grid-column:8"><p class="n">07</p><h2>Books and records</h2></div>
+<div class="st" style="grid-column:9"><p class="n">08</p><h2>Financial reporting</h2></div>
+<div class="st" style="grid-column:10"><p class="n">09</p><h2>Documents</h2></div>
+<div class="st" style="grid-column:11"><p class="n">10</p><h2>Customer Protection</h2></div>
+
+<div class="axis"><div class="fill" id="fill"></div></div>
+<span class="node" style="grid-column:2"></span>
+<span class="node" style="grid-column:3"></span>
+<span class="node" style="grid-column:4"></span>
+<span class="node main" style="grid-column:5"></span>
+<span class="node" style="grid-column:6"></span>
+<span class="node" style="grid-column:7"></span>
+<span class="node" style="grid-column:8"></span>
+<span class="node" style="grid-column:9"></span>
+<span class="node" style="grid-column:10"></span>
+<span class="node" style="grid-column:11"></span>
+
+<div class="lane r1"></div><div class="lane r2"></div><div class="lane r3"></div>
+
+<div class="lab r1 ax"><i></i>Axos Securities</div>
+<div class="cell r1 ax" style="grid-column:2"><span class="chip led"><small>Led</small><b>User, Role, and Permission Management products</b></span></div>
+<div class="cell r1 ax" style="grid-column:5"><span class="chip fam"><small>Working Knowledge</small><b>Trade for Trade (TFT) Capture</b></span></div>
+<div class="cell r1 ax" style="grid-column:7"><span class="chip led"><small>Led</small><b>Broker to Broker Settlement UI</b></span></div>
+<div class="cell r1 ax" style="grid-column:8"><span class="chip led"><small>Led</small><b>Bluesheet Reporting product</b></span></div>
+<div class="cell r1 ax" style="grid-column:10"><span class="chip led"><small>Led</small><b>Document access</b></span></div>
+
+<div class="lab r2 rh"><i></i>Robinhood</div>
+<div class="cell r2 rh" style="grid-column:9"><span class="chip led"><small>Led</small><b>Efficiency tools for Customer Reserve, FOCUS, and PAB reporting</b></span></div>
+<div class="cell r2 rh" style="grid-column:6"><span class="chip fam"><small>Working Knowledge</small><b>Accounting scenarios</b></span></div>
+<div class="cell r2 rh" style="grid-column:3"><span class="chip fam"><small>Working Knowledge</small><b>Accounting scenarios and NACHA file processing</b></span></div>
+<div class="cell r2 rh" style="grid-column:5"><span class="chip fam"><small>Working Knowledge</small><b>NSCC reconciliation and International Trading in US Markets</b></span></div>
+<div class="cell r2 rh" style="grid-column:7"><span class="chip fam"><small>Working Knowledge</small><b>DTCC/NSCC Collateral requirements</b></span></div>
+<div class="cell r2 rh" style="grid-column:8"><span class="chip led"><small>Led</small><b>120+ SEC, FINRA, and Operational Report build<br>Clearing Operations Data Requests</b></span></div>
+
+<div class="lab r3 ca"><i></i>Cash App</div>
+<div class="cell r3 ca" style="grid-column:8"><span class="chip sup"><small>Supported</small><b>SAR and Sanction data requests</b></span></div>
+
+</div>
+</section>
+
+<style>
+.ctrl{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0 clamp(40px,6vw,72px)}
+.count{font:500 15px Fraunces,Georgia,serif;color:var(--soft);margin:0}
+.count b{color:var(--ink);font-weight:600}
+.arrows{display:flex;gap:10px}
+.arw{width:48px;height:48px;border-radius:50%;border:1px solid #c9bfb0;background:var(--paper);color:var(--ink);font-size:20px;cursor:pointer;display:grid;place-items:center;transition:all .2s}
+.arw:hover:not(:disabled){border-color:var(--navy);background:var(--navy);color:#fff}
+.arw:disabled{opacity:.35;cursor:default}
+.arw:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+</style>
+<div class="w ctrl">
+<p class="count" id="count"><b>01</b> of 10 · Account opening</p>
+<div class="arrows"><button class="arw" id="prev" aria-label="Previous stage">&#8592;</button><button class="arw" id="next" aria-label="Next stage">&#8594;</button></div>
+</div>
+
+<script>{
+const sc=document.getElementById('sc'),tl=document.getElementById('tl'),fill=document.getElementById('fill');
+const nodes=[...tl.querySelectorAll('.node')];
+const names=[...tl.querySelectorAll('.st h2')].map(h=>h.textContent);
+const count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
+const colW=()=>nodes[1].offsetLeft-nodes[0].offsetLeft;
+let cur=-1;
+const paint=()=>{
+const max=sc.scrollWidth-sc.clientWidth;
+const ratio=max>0?sc.scrollLeft/max:1;
+let i=Math.round(ratio*(nodes.length-1));
+fill.style.width=(nodes[i].offsetLeft-nodes[0].offsetLeft+24)+'px';
+if(i===cur)return;cur=i;
+nodes.forEach((n,k)=>{n.classList.toggle('on',k===i);n.classList.toggle('seen',k<i)});
+count.innerHTML='';const b=document.createElement('b');b.textContent=String(i+1).padStart(2,'0');
+count.append(b,' of '+String(nodes.length).padStart(2,'0')+' · '+names[i]);
+prev.disabled=i===0;next.disabled=i===nodes.length-1;
+};
+const go=i=>{i=Math.max(0,Math.min(nodes.length-1,i));const max=sc.scrollWidth-sc.clientWidth;sc.scrollTo({left:max*(i/(nodes.length-1)),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+sc.addEventListener('scroll',()=>requestAnimationFrame(paint),{passive:true});
+addEventListener('resize',()=>{cur=-1;paint()});
+prev.addEventListener('click',()=>go(cur-1));
+next.addEventListener('click',()=>go(cur+1));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+let down=false,sx=0,sl=0;
+sc.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=sc.scrollLeft});
+addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4)sc.classList.add('drag');sc.scrollLeft=sl-dx});
+addEventListener('pointerup',()=>{down=false;sc.classList.remove('drag')});
+paint();
+}</script>
+</body>
+</html>
